@@ -1,0 +1,32 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>My New Family · 2026</title>
+<meta property="og:title" content="A letter from Hussein"><meta property="og:description" content="Tap to open. Our friendship in 2026.">
+<link href="https://fonts.googleapis.com/css2?family=Aref+Ruqaa:wght@700&family=Cairo:wght@400;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css"></head><body>
+<div id="bg" aria-hidden="true"><i></i><i></i></div><canvas id="fx" aria-hidden="true"></canvas>
+<div class="strip top" aria-hidden="true"><div></div></div><div class="strip bottom" aria-hidden="true"><div></div></div>
+<button id="music" hidden aria-pressed="false">Music off</button>
+<audio id="song" src="music.mp3" loop preload="none"></audio>
+<header id="welcome"><h1>A sweet memory</h1><p>From Hussein, to the friends who made 2026.</p>
+<button id="start" aria-label="Open the letter"><span class="env"><span class="flap"></span><span class="seal">H</span></span><span class="btn">Tap to open</span></button></header>
+<main hidden>
+<section id="film"><h2>Our year on film</h2><video controls playsinline preload="none" poster="poster.png" width="720" height="1280"><source src="friends.mp4" type="video/mp4"></video></section>
+<section id="family"><div id="pile"></div><h2 id="familyTitle">My New Family</h2></section>
+<section><h2>What I want to tell you</h2><div class="glass" id="letter">
+<p>Some people walk into your life without any announcement, and after a while you cannot picture your days without them.</p>
+<p>We studied at the same tables, stood in the same corridors, shared drinks on the pavement and laughed at things nobody else would get.</p>
+<p>It was not all easy. On the hard days you stayed, and you stood beside me.</p>
+<p>I do not say it enough: you make my life better. Thank you for this year.</p><p>Hussein</p></div></section>
+<section><h2>How would you rate our friendship in 2026?</h2><div id="rate" role="group" aria-label="Rating from 1 to 10"></div><output id="face">Tap a number</output></section>
+<section><h2>Now it is your turn</h2>
+<input id="name" maxlength="50" dir="auto" autocomplete="name" placeholder="Your name" aria-label="Your name">
+<label class="btn">📸 Add your photo<input id="photo" type="file" accept="image/*"></label><img id="mini" alt="" hidden>
+<textarea id="msg" rows="6" maxlength="1500" dir="auto" placeholder="Your favourite memory of us…" aria-label="Your message"></textarea>
+<p id="picked">Your rating: not chosen yet</p>
+<button class="btn" id="previewBtn">Preview my message</button><p id="error" role="alert"></p>
+<article id="preview" class="glass" hidden><pre id="text" dir="auto"></pre><img id="shot" alt="Your selected photo">
+<button class="btn" id="share">Send to Hussein 💫</button><p id="status" role="status"></p>
+<div id="fallback" hidden><a class="btn" id="download" download>Download my photo</a><button class="btn" id="copy">Copy my message</button>
+<ol><li>Download your photo and copy the message.</li><li>Open your WhatsApp chat with Hussein.</li><li>Attach the photo from Gallery or Files.</li><li>Paste the message as the caption and press send.</li></ol></div></article></section>
+</main><script src="app.js"></script></body></html>
